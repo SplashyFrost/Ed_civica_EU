@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EU INSIGHTS — Visione 2030</title>
+  <meta name="description" content="Esperienza interattiva sulle istituzioni dell'Unione Europea.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body oncontextmenu="return false;">
+
+  <!-- PROGRESS BAR -->
+  <div id="scroll-progress"></div>
+
+  <!-- CYBER NAVBAR SIDE -->
+  <nav class="navbar">
+    <div class="navbar__links">
+      <a href="#hero" class="active" title="Home"></a>
+      <a href="#mappa" title="Mappa"></a>
+      <a href="#istituzioni" title="Istituzioni"></a>
+      <a href="#processo" title="Processo"></a>
+      <a href="#impatto" title="Impatto"></a>
+      <a href="#curiosita" title="Curiosità"></a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="hero" class="hero">
+    <div class="hero__bg"></div>
+    <div id="particles" class="hero__particles"></div>
+    <div class="container hero__content">
+      <h1 class="hero__title">
+        <span>Unione</span>
+        <span>Europea</span>
+        <span>Insights</span>
+      </h1>
+      <p class="hero__subtitle">Scopri chi prende davvero le decisioni in Europa — e come influenzano la tua vita ogni singolo giorno.</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOOK SECTION -->
+    <section class="container" style="padding: 100px 0 40px;">
+      <div class="hook-box reveal">
+        <p style="font-size: 2rem; font-weight: 900; line-height: 1.2; letter-spacing: -1px;">
+          Ogni legge, ogni diritto e ogni opportunità nell’UE nasce da un sistema complesso — <span style="color: var(--clr-primary);">ma capire come funziona è più semplice di quanto pensi.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- INTRO STATS -->
+    <section class="container" style="padding-top: 40px;">
+      <div class="intro__stats reveal" style="display: flex; gap: 40px; justify-content: center;">
+        <div class="stat-card" style="background: var(--glass); padding: 40px; border-radius: 30px; border: 1px solid var(--glass-border); text-align: center; flex: 1;">
+          <span class="stat-card__number" data-count="27" style="font-size: 4rem; font-weight: 900; color: var(--clr-primary);">0</span>
+          <p style="text-transform: uppercase; font-weight: 700; opacity: 0.5;">Stati Membri</p>
+        </div>
+        <div class="stat-card" style="background: var(--glass); padding: 40px; border-radius: 30px; border: 1px solid var(--glass-border); text-align: center; flex: 1;">
+          <span class="stat-card__number" data-count="450" style="font-size: 4rem; font-weight: 900; color: var(--clr-primary);">0</span>
+          <p style="text-transform: uppercase; font-weight: 700; opacity: 0.5;">Milioni di Persone</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP SECTION -->
+    <section id="mappa" class="container" style="padding: 100px 0;">
+      <div class="map-section reveal" style="position: relative; background: var(--glass); border-radius: 50px; border: 1px solid var(--glass-border); overflow: hidden; padding: 60px; display: flex; align-items: center; gap: 60px;">
+        <div style="flex: 1;">
+          <h2 style="font-size: 3rem; margin-bottom: 20px; color: var(--clr-primary);">Un'Unione senza frontiere</h2>
+          <p style="font-size: 1.2rem; opacity: 0.7; line-height: 1.6;">Dall'Atlantico al Mar Nero, l'UE unisce culture diverse sotto un unico ideale di pace. Un mercato unico dove non solo le merci, ma anche i tuoi talenti e i tuoi sogni possono viaggiare liberamente.</p>
+        </div>
+        <div style="flex: 1.5; position: relative;">
+          <img src="img/stati-membri.png" alt="Mappa Unione Europea" style="width: 100%; border-radius: 30px; box-shadow: 0 0 50px rgba(0,82,255,0.2); animation: float-map 6s ease-in-out infinite;">
+        </div>
+      </div>
+    </section>
+
+    <!-- BENTO DASHBOARD -->
+    <section id="istituzioni" class="institutions container">
+      <h2 class="section-title reveal" style="margin-bottom: 20px;">Dashboard delle Istituzioni</h2>
+      <p class="reveal" style="margin-bottom: 50px; opacity: 0.6; font-size: 1.1rem; border-left: 2px solid var(--clr-primary); padding-left: 20px;">Seleziona un'istituzione per visualizzare la scheda tecnica completa.</p>
+      
+      <div class="cards-grid reveal">
+        
+        <!-- 1. CONSIGLIO EUROPEO -->
+        <article class="inst-card" data-id="consiglio-europeo">
+          <div class="inst-card__img-wrap"><img src="img/quartiar-generale.png" alt="Consiglio Europeo"></div>
+          <div class="inst-card__content-base">
+            <div class="inst-card__tag">Potere Strategico</div>
+            <h3>Consiglio Europeo</h3>
+            <div class="why-badge">Perché conta</div>
+            <p class="hover-text">Scopri le strategie dei leader.</p>
+          </div>
+          <div class="inst-card__detail">
+            <div class="detail-grid">
+              <div class="detail-item"><strong>Cos'è:</strong> <p>L'organo che definisce la direzione politica generale dell'UE. Non crea leggi, ma stabilisce priorità e strategie.</p></div>
+              <div class="detail-item"><strong>Sede:</strong> <p>Bruxelles, Belgio</p></div>
+              <div class="detail-item"><strong>Cosa fa:</strong> <p>Definisce le grandi linee politiche, gestisce le crisi e orienta il futuro dell'Unione.</p></div>
+              <div class="detail-item"><strong>Membri:</strong> <p>Capi di Stato o di governo, Presidente del Consiglio Europeo e Presidente della Commissione.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. COMMISSIONE EUROPEA -->
+        <article class="inst-card" data-id="commissione">
+          <div class="inst-card__img-wrap"><img src="img/democratic-assembly.png" alt="Commissione"></div>
+          <div class="inst-card__content-base">
+            <div class="inst-card__tag">Esecutivo</div>
+            <h3>Commissione Europea</h3>
+            <div class="why-badge">Perché conta</div>
+            <p class="hover-text">Esplora il motore dell'Europa.</p>
+          </div>
+          <div class="inst-card__detail">
+            <div class="detail-grid">
+              <div class="detail-item"><strong>Cos'è:</strong> <p>L'organo esecutivo dell'UE. Rappresenta gli interessi dell'Unione nel suo insieme.</p></div>
+              <div class="detail-item"><strong>Sede:</strong> <p>Bruxelles, Belgio</p></div>
+              <div class="detail-item"><strong>Cosa fa:</strong> <p>Propone nuove leggi, gestisce il bilancio europeo e controlla che le leggi vengano applicate.</p></div>
+              <div class="detail-item"><strong>Membri:</strong> <p>Un commissario per ogni Stato membro, ognuno con competenze specifiche.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. PARLAMENTO EUROPEO -->
+        <article class="inst-card" data-id="parlamento">
+          <div class="inst-card__img-wrap"><img src="img/parlamento.png" alt="Parlamento"></div>
+          <div class="inst-card__content-base">
+            <div class="inst-card__tag">Voto Diretto</div>
+            <h3>Parlamento Europeo</h3>
+            <div class="why-badge">Perché conta</div>
+            <p class="hover-text">La tua voce nel cuore dell'UE.</p>
+          </div>
+          <div class="inst-card__detail">
+            <div class="detail-grid">
+              <div class="detail-item"><strong>Cos'è:</strong> <p>L'unica istituzione eletta direttamente dai cittadini europei.</p></div>
+              <div class="detail-item"><strong>Sede:</strong> <p>Strasburgo (principale), Bruxelles e Lussemburgo</p></div>
+              <div class="detail-item"><strong>Cosa fa:</strong> <p>Discute e approva le leggi, controlla le altre istituzioni e approva il bilancio UE.</p></div>
+              <div class="detail-item"><strong>Membri:</strong> <p>Deputati eletti dai cittadini dei Paesi membri.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. CONSIGLIO DELL'UNIONE EUROPEA -->
+        <article class="inst-card" data-id="consiglio-ue">
+          <div class="inst-card__img-wrap"><img src="img/bandiera-eu.png" alt="Consiglio UE"></div>
+          <div class="inst-card__content-base">
+            <div class="inst-card__tag">Legislativo</div>
+            <h3>Consiglio dell'UE</h3>
+            <div class="why-badge">Perché conta</div>
+            <p class="hover-text">Vedi come decidono i governi.</p>
+          </div>
+          <div class="inst-card__detail">
+            <div class="detail-grid">
+              <div class="detail-item"><strong>Cos'è:</strong> <p>L'organo che rappresenta i governi degli Stati membri.</p></div>
+              <div class="detail-item"><strong>Sede:</strong> <p>Bruxelles, Belgio</p></div>
+              <div class="detail-item"><strong>Cosa fa:</strong> <p>Approva le leggi con il Parlamento, coordina le politiche e firma accordi internazionali.</p></div>
+              <div class="detail-item"><strong>Presidenza:</strong> <p>Rotazione ogni 6 mesi tra gli Stati membri.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. CORTE DI GIUSTIZIA -->
+        <article class="inst-card" data-id="corte-giustizia">
+          <div class="inst-card__img-wrap"><img src="img/justice.png" alt="Corte di Giustizia"></div>
+          <div class="inst-card__content-base">
+            <div class="inst-card__tag">Diritto</div>
+            <h3>Corte di Giustizia</h3>
+            <div class="why-badge">Perché conta</div>
+            <p class="hover-text">Entra nel tempio della legalità.</p>
+          </div>
+          <div class="inst-card__detail">
+            <div class="detail-grid">
+              <div class="detail-item"><strong>Cos'è:</strong> <p>Garantisce che il diritto europeo sia applicato in modo uniforme ovunque.</p></div>
+              <div class="detail-item"><strong>Sede:</strong> <p>Lussemburgo</p></div>
+              <div class="detail-item"><strong>Cosa fa:</strong> <p>Interpreta le leggi, risolve controversie tra Stati e istituzioni e protegge i diritti.</p></div>
+              <div class="detail-item"><strong>Membri:</strong> <p>Giudici e avvocati generali nominati dagli Stati membri.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. BCE -->
+        <article class="inst-card" data-id="bce">
+          <div class="inst-card__img-wrap"><img src="img/euro.png" alt="BCE"></div>
+          <div class="inst-card__content-base">
+            <div class="inst-card__tag">Moneta</div>
+            <h3>Banca Centrale</h3>
+            <div class="why-badge">Perché conta</div>
+            <p class="hover-text">Analizza la stabilità dell'Euro.</p>
+          </div>
+          <div class="inst-card__detail">
+            <div class="detail-grid">
+              <div class="detail-item"><strong>Cos'è:</strong> <p>La banca centrale dei Paesi che utilizzano l'euro.</p></div>
+              <div class="detail-item"><strong>Sede:</strong> <p>Francoforte, Germania</p></div>
+              <div class="detail-item"><strong>Cosa fa:</strong> <p>Gestisce l'euro, mantiene la stabilità dei prezzi e definisce la politica monetaria.</p></div>
+              <div class="detail-item"><strong>Presidente:</strong> <p>Christine Lagarde</p></div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="processo" class="container" style="padding: 100px 0;">
+      <h2 class="section-title reveal" style="margin-bottom: 20px;">Come nascono le decisioni nell’Unione Europea</h2>
+      <p class="reveal" style="margin-bottom: 60px; max-width: 800px; opacity: 0.7; font-size: 1.1rem; line-height: 1.6;">
+        Dietro ogni legge europea c’è un processo preciso fatto di analisi, confronto e compromessi. Non è qualcosa di automatico: più istituzioni collaborano per garantire che ogni decisione rappresenti sia gli interessi dei cittadini sia quelli degli Stati membri.
+      </p>
+
+      <div class="timeline">
+        <div class="timeline__step reveal">
+          <div class="timeline__number">01</div>
+          <div>
+            <h3>Proposta</h3>
+            <p>Tutto inizia con la Commissione europea. Analizza problemi reali (come ambiente, economia o tecnologia) e prepara una proposta di legge.</p>
+            <p style="margin-top: 10px; color: var(--clr-primary); font-weight: 700;">È il momento in cui un’idea diventa qualcosa di concreto.</p>
+          </div>
+        </div>
+        <div class="timeline__step reveal">
+          <div class="timeline__number">02</div>
+          <div>
+            <h3>Discussione e modifica</h3>
+            <p>La proposta passa al Parlamento europeo e al Consiglio dell’Unione Europea. Qui viene esaminata, discussa e spesso modificata.</p>
+            <p style="margin-top: 10px; color: var(--clr-primary); font-weight: 700;">È la fase più complessa: negoziazioni, compromessi e accordi.</p>
+          </div>
+        </div>
+        <div class="timeline__step reveal">
+          <div class="timeline__number">03</div>
+          <div>
+            <h3>Approvazione</h3>
+            <p>Se Parlamento e Consiglio trovano un accordo, la legge viene approvata.</p>
+            <p style="margin-top: 10px; color: var(--clr-primary); font-weight: 700;">Da questo momento diventa ufficiale e valida in tutta l’Unione.</p>
+          </div>
+        </div>
+        <div class="timeline__step reveal">
+          <div class="timeline__number">04</div>
+          <div>
+            <h3>Applicazione</h3>
+            <p>Gli Stati membri applicano la legge nei propri sistemi nazionali.</p>
+            <p style="margin-top: 10px; color: var(--clr-primary); font-weight: 700;">Le decisioni prese a livello europeo entrano nella vita quotidiana.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal" style="margin-top: 60px; text-align: center; background: rgba(0,82,255,0.05); padding: 40px; border-radius: 30px; border: 1px solid var(--clr-primary);">
+        <p style="font-size: 1.5rem; font-weight: 900; color: #fff;">“Ogni diritto che usi ogni giorno è passato da questo processo.”</p>
+      </div>
+    </section>
+
+    <!-- IMPACT -->
+    <section id="impatto" class="container">
+      <h2 class="section-title reveal" style="margin-bottom: 60px;">Impatto Reale</h2>
+      <div class="impact__grid">
+        <div class="impact-card reveal">
+          <div style="font-size: 3.5rem; margin-bottom: 25px;">🛡️</div>
+          <h3>Privacy GDPR</h3>
+          <p style="margin-bottom: 30px;">Ogni volta che accetti o rifiuti i cookie su un sito, stai esercitando un tuo diritto europeo. I tuoi dati sono tuoi.</p>
+          <div class="impact-card__bar" data-width="95"></div>
+        </div>
+        <div class="impact-card reveal">
+          <div style="font-size: 3.5rem; margin-bottom: 25px;">🌍</div>
+          <h3>Roaming Zero</h3>
+          <p style="margin-bottom: 30px;">Quando viaggi e usi Instagram o WhatsApp senza costi extra, è grazie all'UE. I confini digitali sono caduti.</p>
+          <div class="impact-card__bar" data-width="100"></div>
+        </div>
+        <div class="impact-card reveal">
+          <div style="font-size: 3.5rem; margin-bottom: 25px;">🎓</div>
+          <h3>Erasmus+</h3>
+          <p style="margin-bottom: 30px;">10 milioni di vite cambiate. Un'opportunità concreta di studio e lavoro che abbatte barriere mentali prima che fisiche.</p>
+          <div class="impact-card__bar" data-width="85"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURIOSITY GRID -->
+    <section id="curiosita" class="container" style="padding: 120px 0;">
+      <h2 class="section-title reveal" style="margin-bottom: 60px;">Curiosità & Riflessioni</h2>
+      <div class="curiosity__grid">
+        <div class="curiosity-card reveal">
+          <h3 style="color: var(--clr-accent);">Premio Nobel</h3>
+          <p>Nel 2012 l'UE ha vinto il Premio Nobel per la Pace: una prova storica che l'unione è più forte del conflitto.</p>
+        </div>
+        <div class="curiosity-card reveal">
+          <h3 style="color: var(--clr-accent);">Potere Unico</h3>
+          <p>L’UE non è uno Stato, ma può creare leggi vincolanti per 450 milioni di persone. Una sovranità condivisa senza precedenti.</p>
+        </div>
+        <div class="curiosity-card reveal">
+          <h3 style="color: var(--clr-accent);">Inno Universale</h3>
+          <p>L'inno europeo è pura musica (Beethoven) senza testo: un linguaggio che non ha bisogno di traduzioni per unire.</p>
+        </div>
+        <div class="curiosity-card reveal">
+          <h3 style="color: var(--clr-accent);">Passaporto Potente</h3>
+          <p>Il passaporto UE è il tuo lasciapassare globale: l'accesso libero a oltre 180 paesi nel mondo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL SECTION -->
+    <section id="perche-conta" class="container" style="padding: 100px 0 150px;">
+      <div class="final-cta reveal">
+        <h2 style="font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 30px; position: relative; z-index: 2;">Perché tutto questo conta</h2>
+        <p style="font-size: 1.5rem; max-width: 900px; margin: 0 auto; line-height: 1.5; opacity: 0.9; position: relative; z-index: 2;">
+          L’Unione Europea non è qualcosa di distante: è presente nelle tue scelte quotidiane, nei diritti che eserciti e nelle opportunità che hai. Capire come funziona significa capire meglio il mondo in cui vivi e il futuro che puoi contribuire a costruire.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p style="letter-spacing: 5px; font-weight: 700;">EU INSIGHTS — VISIONE 2030</p>
+      <p style="margin-top: 20px; opacity: 0.4;">Progettato con precisione per un'esperienza educativa d'avanguardia.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
