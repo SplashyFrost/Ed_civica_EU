@@ -4,21 +4,21 @@ document.addEventListener('DOMContentLoaded', () => {
   const cards = document.querySelectorAll('.inst-card');
   const grid = document.querySelector('.cards-grid');
   const institutionsSection = document.getElementById('istituzioni');
+  let isAnimating = false;
 
   cards.forEach(card => {
     card.addEventListener('click', () => {
-      // Se la card è già attiva, avviamo la chiusura fluida
+      if (isAnimating) return;
+      
       if (card.classList.contains('active')) {
         closeCard(card);
         return;
       }
 
-      // Se c'è un'altra card aperta, la chiudiamo prima
       const activeCard = document.querySelector('.inst-card.active');
       if (activeCard) {
         closeCard(activeCard);
-        // Aspettiamo un po' prima di aprire la nuova per non accavallare i movimenti
-        setTimeout(() => openCard(card), 600);
+        setTimeout(() => openCard(card), 700); 
       } else {
         openCard(card);
       }
@@ -26,37 +26,62 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   function openCard(card) {
+    isAnimating = true;
     grid.classList.add('shuffling');
     
+    // Aspettiamo un istante che lo shuffle copra la vista
     setTimeout(() => {
       card.classList.add('active');
       
+      const sectionTop = institutionsSection.getBoundingClientRect().top + window.scrollY - 30;
+      window.scrollTo({ top: sectionTop, behavior: 'smooth' });
+
       setTimeout(() => {
         grid.classList.remove('shuffling');
-      }, 100);
-
-      const sectionTop = institutionsSection.getBoundingClientRect().top + window.scrollY - 60;
-      window.scrollTo({ top: sectionTop, behavior: 'smooth' });
-    }, 200);
+        isAnimating = false;
+      }, 600);
+    }, 80); 
   }
 
   function closeCard(card) {
+    isAnimating = true;
+    grid.classList.add('shuffling'); // Sfochiamo PRIMA
     card.classList.add('closing');
-    grid.classList.add('shuffling');
     
-    // Aspettiamo che l'animazione maskReverse finisca (1s nel CSS)
+    // Togliamo active con un leggero ritardo rispetto allo shuffle
     setTimeout(() => {
       card.classList.remove('active');
-      card.classList.remove('closing');
-      grid.classList.remove('shuffling');
-    }, 800);
+      
+      setTimeout(() => {
+        card.classList.remove('closing');
+        grid.classList.remove('shuffling');
+        isAnimating = false;
+      }, 500); 
+    }, 150); // Questo ritardo nasconde lo scatto del DOM
   }
+
+  /* ---------- ACTIVE NAV SCROLL TRACKING ---------- */
+  const navLinks = document.querySelectorAll('.navbar__links a');
+  const sections = document.querySelectorAll('header, section[id]');
+
+  const navObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.getAttribute('id');
+        navLinks.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+        });
+      }
+    });
+  }, { threshold: 0.4 });
+
+  sections.forEach(section => navObserver.observe(section));
 
   /* ---------- COUNTER ANIMATION LOGIC ---------- */
   const animateNumbers = (element) => {
     const target = parseInt(element.getAttribute('data-count'));
     let current = 0;
-    const duration = 2500; // Un po' più lento
+    const duration = 2000;
     const stepTime = Math.abs(Math.floor(duration / target));
     
     const timer = setInterval(() => {
@@ -69,8 +94,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }, stepTime);
   };
 
-  /* ---------- INTERSECTION OBSERVER ---------- */
-  const observer = new IntersectionObserver((entries) => {
+  /* ---------- REVEAL ON SCROLL ---------- */
+  const revealObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.add('visible');
@@ -78,13 +103,11 @@ document.addEventListener('DOMContentLoaded', () => {
         statNumbers.forEach(num => {
           if (num.innerText === '0') animateNumbers(num);
         });
-      } else {
-        entry.target.classList.remove('visible');
       }
     });
   }, { threshold: 0.1 });
 
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
   /* ---------- PARTICLES GENERATION ---------- */
   const particlesContainer = document.getElementById('particles');
@@ -92,10 +115,8 @@ document.addEventListener('DOMContentLoaded', () => {
     for (let i = 0; i < 40; i++) {
       const p = document.createElement('span');
       const size = Math.random() * 3 + 1;
-      p.style.width = size + 'px';
-      p.style.height = size + 'px';
-      p.style.left = Math.random() * 100 + '%';
-      p.style.bottom = '-10%';
+      p.style.width = size + 'px'; p.style.height = size + 'px';
+      p.style.left = Math.random() * 100 + '%'; p.style.bottom = '-10%';
       p.style.animationDuration = Math.random() * 8 + 7 + 's';
       p.style.animationDelay = Math.random() * 5 + 's';
       particlesContainer.appendChild(p);

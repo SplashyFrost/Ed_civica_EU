@@ -43,45 +43,45 @@
 
   <main>
     <!-- HOOK SECTION -->
-    <section class="container" style="padding: 100px 0 40px;">
+    <section class="container section-spacer">
       <div class="hook-box reveal">
-        <p style="font-size: 2rem; font-weight: 900; line-height: 1.2; letter-spacing: -1px;">
-          Ogni legge, ogni diritto e ogni opportunità nell’UE nasce da un sistema complesso — <span style="color: var(--clr-primary);">ma capire come funziona è più semplice di quanto pensi.</span>
+        <p class="hook-text">
+          Ogni legge, ogni diritto e ogni opportunità nell’UE nasce da un sistema complesso — <span class="highlight">ma capire come funziona è più semplice di quanto pensi.</span>
         </p>
       </div>
     </section>
 
     <!-- INTRO STATS -->
-    <section class="container" style="padding-top: 40px;">
-      <div class="intro__stats reveal" style="display: flex; gap: 40px; justify-content: center;">
-        <div class="stat-card" style="background: var(--glass); padding: 40px; border-radius: 30px; border: 1px solid var(--glass-border); text-align: center; flex: 1;">
-          <span class="stat-card__number" data-count="27" style="font-size: 4rem; font-weight: 900; color: var(--clr-primary);">0</span>
-          <p style="text-transform: uppercase; font-weight: 700; opacity: 0.5;">Stati Membri</p>
+    <section class="container section-spacer">
+      <div class="intro__stats reveal">
+        <div class="stat-card">
+          <span class="stat-card__number" data-count="27">0</span>
+          <p class="stat-label">Stati Membri</p>
         </div>
-        <div class="stat-card" style="background: var(--glass); padding: 40px; border-radius: 30px; border: 1px solid var(--glass-border); text-align: center; flex: 1;">
-          <span class="stat-card__number" data-count="450" style="font-size: 4rem; font-weight: 900; color: var(--clr-primary);">0</span>
-          <p style="text-transform: uppercase; font-weight: 700; opacity: 0.5;">Milioni di Persone</p>
+        <div class="stat-card">
+          <span class="stat-card__number" data-count="450">0</span>
+          <p class="stat-label">Milioni di Persone</p>
         </div>
       </div>
     </section>
 
     <!-- MAP SECTION -->
-    <section id="mappa" class="container" style="padding: 100px 0;">
-      <div class="map-section reveal" style="position: relative; background: var(--glass); border-radius: 50px; border: 1px solid var(--glass-border); overflow: hidden; padding: 60px; display: flex; align-items: center; gap: 60px;">
-        <div style="flex: 1;">
-          <h2 style="font-size: 3rem; margin-bottom: 20px; color: var(--clr-primary);">Un'Unione senza frontiere</h2>
-          <p style="font-size: 1.2rem; opacity: 0.7; line-height: 1.6;">Dall'Atlantico al Mar Nero, l'UE unisce culture diverse sotto un unico ideale di pace. Un mercato unico dove non solo le merci, ma anche i tuoi talenti e i tuoi sogni possono viaggiare liberamente.</p>
+    <section id="mappa" class="container section-spacer">
+      <div class="map-section reveal">
+        <div class="map-content">
+          <h2 class="section-title-sm">Un'Unione senza frontiere</h2>
+          <p class="section-desc">Dall'Atlantico al Mar Nero, l'UE unisce culture diverse sotto un unico ideale di pace. Un mercato unico dove non solo le merci, ma anche i tuoi talenti e i tuoi sogni possono viaggiare liberamente.</p>
         </div>
-        <div style="flex: 1.5; position: relative;">
-          <img src="img/stati-membri.png" alt="Mappa Unione Europea" style="width: 100%; border-radius: 30px; box-shadow: 0 0 50px rgba(0,82,255,0.2); animation: float-map 6s ease-in-out infinite;">
+        <div class="map-visual">
+          <img src="img/stati-membri.png" alt="Mappa Unione Europea" class="floating-img">
         </div>
       </div>
     </section>
 
     <!-- BENTO DASHBOARD -->
     <section id="istituzioni" class="institutions container">
-      <h2 class="section-title reveal" style="margin-bottom: 20px;">Dashboard delle Istituzioni</h2>
-      <p class="reveal" style="margin-bottom: 50px; opacity: 0.6; font-size: 1.1rem; border-left: 2px solid var(--clr-primary); padding-left: 20px;">Seleziona un'istituzione per visualizzare la scheda tecnica completa.</p>
+      <h2 class="section-title reveal">Dashboard delle Istituzioni</h2>
+      <p class="section-instruction reveal">Seleziona un'istituzione per visualizzare la scheda tecnica completa.</p>
       
       <div class="cards-grid reveal">
         
@@ -203,105 +203,105 @@
     </section>
 
     <!-- TIMELINE -->
-    <section id="processo" class="container" style="padding: 100px 0;">
-      <h2 class="section-title reveal" style="margin-bottom: 20px;">Come nascono le decisioni nell’Unione Europea</h2>
-      <p class="reveal" style="margin-bottom: 60px; max-width: 800px; opacity: 0.7; font-size: 1.1rem; line-height: 1.6;">
+    <section id="processo" class="container section-spacer">
+      <h2 class="section-title reveal">Come nascono le decisioni nell’Unione Europea</h2>
+      <p class="reveal section-intro">
         Dietro ogni legge europea c’è un processo preciso fatto di analisi, confronto e compromessi. Non è qualcosa di automatico: più istituzioni collaborano per garantire che ogni decisione rappresenti sia gli interessi dei cittadini sia quelli degli Stati membri.
       </p>
 
       <div class="timeline">
         <div class="timeline__step reveal">
           <div class="timeline__number">01</div>
-          <div>
+          <div class="timeline__content">
             <h3>Proposta</h3>
-            <p>Tutto inizia con la Commissione europea. Analizza problemi reali (come ambiente, economia o tecnologia) e prepara una proposta di legge.</p>
-            <p style="margin-top: 10px; color: var(--clr-primary); font-weight: 700;">È il momento in cui un’idea diventa qualcosa di concreto.</p>
+            <p>Tutto inizia con la Commissione europea. Analizza problemi reali e prepara una proposta di legge.</p>
+            <p class="timeline-highlight">È il momento in cui un’idea diventa qualcosa di concreto.</p>
           </div>
         </div>
         <div class="timeline__step reveal">
           <div class="timeline__number">02</div>
-          <div>
+          <div class="timeline__content">
             <h3>Discussione e modifica</h3>
-            <p>La proposta passa al Parlamento europeo e al Consiglio dell’Unione Europea. Qui viene esaminata, discussa e spesso modificata.</p>
-            <p style="margin-top: 10px; color: var(--clr-primary); font-weight: 700;">È la fase più complessa: negoziazioni, compromessi e accordi.</p>
+            <p>La proposta passa al Parlamento e al Consiglio dell’UE. Qui viene esaminata, discussa e spesso modificata.</p>
+            <p class="timeline-highlight">È la fase più complessa: negoziazioni, compromessi e accordi.</p>
           </div>
         </div>
         <div class="timeline__step reveal">
           <div class="timeline__number">03</div>
-          <div>
+          <div class="timeline__content">
             <h3>Approvazione</h3>
             <p>Se Parlamento e Consiglio trovano un accordo, la legge viene approvata.</p>
-            <p style="margin-top: 10px; color: var(--clr-primary); font-weight: 700;">Da questo momento diventa ufficiale e valida in tutta l’Unione.</p>
+            <p class="timeline-highlight">Da questo momento diventa ufficiale e valida in tutta l’Unione.</p>
           </div>
         </div>
         <div class="timeline__step reveal">
           <div class="timeline__number">04</div>
-          <div>
+          <div class="timeline__content">
             <h3>Applicazione</h3>
             <p>Gli Stati membri applicano la legge nei propri sistemi nazionali.</p>
-            <p style="margin-top: 10px; color: var(--clr-primary); font-weight: 700;">Le decisioni prese a livello europeo entrano nella vita quotidiana.</p>
+            <p class="timeline-highlight">Le decisioni prese a livello europeo entrano nella vita quotidiana.</p>
           </div>
         </div>
       </div>
 
-      <div class="reveal" style="margin-top: 60px; text-align: center; background: rgba(0,82,255,0.05); padding: 40px; border-radius: 30px; border: 1px solid var(--clr-primary);">
-        <p style="font-size: 1.5rem; font-weight: 900; color: #fff;">“Ogni diritto che usi ogni giorno è passato da questo processo.”</p>
+      <div class="reveal final-quote-box">
+        <p class="final-quote">“Ogni diritto che usi ogni giorno è passato da questo processo.”</p>
       </div>
     </section>
 
     <!-- IMPACT -->
-    <section id="impatto" class="container">
-      <h2 class="section-title reveal" style="margin-bottom: 60px;">Impatto Reale</h2>
+    <section id="impatto" class="container section-spacer">
+      <h2 class="section-title reveal">Impatto Reale</h2>
       <div class="impact__grid">
         <div class="impact-card reveal">
-          <div style="font-size: 3.5rem; margin-bottom: 25px;">🛡️</div>
+          <div class="impact-icon">🛡️</div>
           <h3>Privacy GDPR</h3>
-          <p style="margin-bottom: 30px;">Ogni volta che accetti o rifiuti i cookie su un sito, stai esercitando un tuo diritto europeo. I tuoi dati sono tuoi.</p>
+          <p>Ogni volta che accetti o rifiuti i cookie su un sito, stai esercitando un tuo diritto europeo. I tuoi dati sono tuoi.</p>
           <div class="impact-card__bar" data-width="95"></div>
         </div>
         <div class="impact-card reveal">
-          <div style="font-size: 3.5rem; margin-bottom: 25px;">🌍</div>
+          <div class="impact-icon">🌍</div>
           <h3>Roaming Zero</h3>
-          <p style="margin-bottom: 30px;">Quando viaggi e usi Instagram o WhatsApp senza costi extra, è grazie all'UE. I confini digitali sono caduti.</p>
+          <p>Quando viaggi e usi Instagram o WhatsApp senza costi extra, è grazie all'UE. I confini digitali sono caduti.</p>
           <div class="impact-card__bar" data-width="100"></div>
         </div>
         <div class="impact-card reveal">
-          <div style="font-size: 3.5rem; margin-bottom: 25px;">🎓</div>
+          <div class="impact-icon">🎓</div>
           <h3>Erasmus+</h3>
-          <p style="margin-bottom: 30px;">10 milioni di vite cambiate. Un'opportunità concreta di studio e lavoro che abbatte barriere mentali prima che fisiche.</p>
+          <p>10 milioni di vite cambiate. Un'opportunità concreta di studio e lavoro che abbatte barriere mentali prima che fisiche.</p>
           <div class="impact-card__bar" data-width="85"></div>
         </div>
       </div>
     </section>
 
     <!-- CURIOSITY GRID -->
-    <section id="curiosita" class="container" style="padding: 120px 0;">
-      <h2 class="section-title reveal" style="margin-bottom: 60px;">Curiosità & Riflessioni</h2>
+    <section id="curiosita" class="container section-spacer">
+      <h2 class="section-title reveal">Curiosità & Riflessioni</h2>
       <div class="curiosity__grid">
         <div class="curiosity-card reveal">
-          <h3 style="color: var(--clr-accent);">Premio Nobel</h3>
+          <h3 class="accent-title">Premio Nobel</h3>
           <p>Nel 2012 l'UE ha vinto il Premio Nobel per la Pace: una prova storica che l'unione è più forte del conflitto.</p>
         </div>
         <div class="curiosity-card reveal">
-          <h3 style="color: var(--clr-accent);">Potere Unico</h3>
+          <h3 class="accent-title">Potere Unico</h3>
           <p>L’UE non è uno Stato, ma può creare leggi vincolanti per 450 milioni di persone. Una sovranità condivisa senza precedenti.</p>
         </div>
         <div class="curiosity-card reveal">
-          <h3 style="color: var(--clr-accent);">Inno Universale</h3>
+          <h3 class="accent-title">Inno Universale</h3>
           <p>L'inno europeo è pura musica (Beethoven) senza testo: un linguaggio che non ha bisogno di traduzioni per unire.</p>
         </div>
         <div class="curiosity-card reveal">
-          <h3 style="color: var(--clr-accent);">Passaporto Potente</h3>
+          <h3 class="accent-title">Passaporto Potente</h3>
           <p>Il passaporto UE è il tuo lasciapassare globale: l'accesso libero a oltre 180 paesi nel mondo.</p>
         </div>
       </div>
     </section>
 
     <!-- FINAL SECTION -->
-    <section id="perche-conta" class="container" style="padding: 100px 0 150px;">
+    <section id="perche-conta" class="container section-spacer-lg">
       <div class="final-cta reveal">
-        <h2 style="font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 30px; position: relative; z-index: 2;">Perché tutto questo conta</h2>
-        <p style="font-size: 1.5rem; max-width: 900px; margin: 0 auto; line-height: 1.5; opacity: 0.9; position: relative; z-index: 2;">
+        <h2 class="final-title">Perché tutto questo conta</h2>
+        <p class="final-desc">
           L’Unione Europea non è qualcosa di distante: è presente nelle tue scelte quotidiane, nei diritti che eserciti e nelle opportunità che hai. Capire come funziona significa capire meglio il mondo in cui vivi e il futuro che puoi contribuire a costruire.
         </p>
       </div>
@@ -310,8 +310,8 @@
 
   <footer class="footer">
     <div class="container">
-      <p style="letter-spacing: 5px; font-weight: 700;">EU INSIGHTS — VISIONE 2030</p>
-      <p style="margin-top: 20px; opacity: 0.4;">Progettato con precisione per un'esperienza educativa d'avanguardia.</p>
+      <p class="footer-brand">EU INSIGHTS — VISIONE 2030</p>
+      <p class="footer-note">Progettato con precisione per un'esperienza educativa d'avanguardia.</p>
     </div>
   </footer>
 
